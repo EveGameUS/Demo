@@ -1,0 +1,6 @@
+{
+  "name": "@mb/client", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "@mb/shared": "*", "three": "^0.170.0" },
+  "devDependencies": { "@types/three": "^0.170.0", "vite": "^6.0.0" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Magic & Beast",
+  "short_name": "Magic&Beast",
+  "description": "Action Fantasy MMORPG",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#120d0a",
+  "theme_color": "#120d0a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
